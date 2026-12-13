@@ -23,7 +23,7 @@ services:
     restart: unless-stopped
     env_file: .env.contact
     volumes:
-      - ./site/data/forms.toml:/etc/contact/forms.toml:ro
+      - ./data/forms.toml:/etc/contact/forms.toml:ro
     read_only: true
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]

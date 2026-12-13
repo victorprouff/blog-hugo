@@ -112,8 +112,14 @@ theme = "hugo-blog-awesome"
     pageRef="tools"
     name = "Boîte à outils"
     url = "/tools/"
-    weight = 300
+    weight = 40
+  [[Languages.fr-fr.menu.main]]
+    pageRef="contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 50
 
+      
 [Languages.fr-fr.params]
   sitename = "Victor Prouff blog"
   defaultColor = "dark" # set color mode: dark, light, auto
