@@ -1,25 +1,31 @@
-version: "3.0"
+# Développement local uniquement (la production est déployée par Dokploy
+# à partir du Dockerfile).
 
 services:
+  # Récupère le thème s'il n'est pas déjà là (il n'est pas versionné).
   build:
     image: bitnami/git
     volumes:
       - ./themes/:/themes
-    command: git clone https://github.com/victorprouff/anatole.git /themes/anatole
+    command: sh -c '[ -d /themes/hugo-blog-awesome ] || git clone --depth 1 https://github.com/victorprouff/hugo-blog-awesome /themes/hugo-blog-awesome'
 
+  # Même version de Hugo que le Dockerfile (le module contact exige >= 0.156).
   hugo:
-    image: pockost/hugo:0.69.0
+    image: ghcr.io/gohugoio/hugo:v0.169.0
     volumes:
-      - ./:/src
+      - ./:/project
     user: "1000:1000"
-    command: serve --bind=0.0.0.0 -D
+    command: server --bind=0.0.0.0 -D
     ports:
       - 1313:1313
     depends_on:
-      - build
+      build:
+        condition: service_completed_successfully
 
+  # Note : `hugo server` ne relaie pas /api/contact/ vers ce service ; en
+  # local, le formulaire s'affiche mais l'envoi ne fonctionne pas.
   contact:
-    image: ghcr.io/victorprouff/contact:0.1
+    image: ghcr.io/victorprouff/contact:0.2
     restart: unless-stopped
     env_file: .env.contact
     volumes:
