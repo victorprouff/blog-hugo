@@ -216,3 +216,8 @@ url = "mailto:contact-pro@victorprouff.fr"
 [mediaTypes]
   [mediaTypes."text/htaccess"]
     suffixes = ["htaccess"]
+
+# Modules
+[module]
+  [[module.imports]]
+    path = "github.com/victorprouff/contact/hugo"

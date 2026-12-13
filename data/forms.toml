@@ -1,0 +1,4 @@
+[main]
+subject = "Nouveau message depuis le site"
+redirect = "/merci/"
+error_redirect = "/erreur/"

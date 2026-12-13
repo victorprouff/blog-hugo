@@ -1,0 +1,37 @@
+{{- /* Message d'erreur du formulaire de contact. Usage : {{< contact-error >}} ou {{< contact-error "devis" >}} */ -}}
+{{- $id := .Get 0 | default "main" -}}
+{{- $fields := slice -}}
+{{- with hugo.Data.forms }}{{ with index . $id }}{{ range .fields -}}
+  {{- $fields = $fields | append (dict "name" .name "label" (.label | default .name)) -}}
+{{- end }}{{ end }}{{ end -}}
+{{- if not $fields -}}
+  {{- $fields = slice (dict "name" "name" "label" "Nom") (dict "name" "email" "label" "Email") (dict "name" "message" "label" "Message") -}}
+{{- end -}}
+<p id="contact-error-message">Le message n'a pas pu être envoyé. Revenez à la page précédente pour réessayer.</p>
+<script>
+(function () {
+  var messages = {
+    missing_field: "Le champ « {field} » est obligatoire.",
+    too_long: "Le champ « {field} » est trop long.",
+    invalid_characters: "Le champ « {field} » contient des caractères non autorisés.",
+    invalid_email: "L'adresse email n'est pas valide.",
+    invalid_url: "L'adresse web n'est pas valide (elle doit commencer par https://).",
+    invalid_tel: "Le numéro de téléphone n'est pas valide.",
+    invalid_choice: "Le choix du champ « {field} » n'est pas valide.",
+    rate_limited: "Trop de messages envoyés depuis votre connexion. Réessayez dans une heure.",
+    too_fast: "Envoi trop rapide. Patientez quelques secondes avant de renvoyer le formulaire.",
+    token_expired: "La page a expiré. Rechargez-la, puis renvoyez le formulaire.",
+    token_missing: "Rechargez la page, puis renvoyez le formulaire.",
+    token_invalid: "Rechargez la page, puis renvoyez le formulaire.",
+    send_failed: "Un problème technique a empêché l'envoi. Réessayez plus tard."
+  };
+  var fields = {{ $fields }};
+  var params = new URLSearchParams(window.location.search);
+  var text = messages[params.get("error")];
+  if (!text) return;
+  var label = "ce champ";
+  fields.forEach(function (f) { if (f.name === params.get("field")) label = f.label; });
+  var el = document.getElementById("contact-error-message");
+  el.textContent = text.replace("{field}", label) + " Revenez à la page précédente pour corriger.";
+})();
+</script>
