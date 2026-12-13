@@ -1,11 +1,12 @@
 ---
-title: "Erreur"
+title: "Ah ... la boulette ..."
 description: ""
 summary: ""
+url: /erreur/
+toc: false
+comments: false
 draft: false
 ---
-
-## Ah ... la boulette ...
 
 Un problème a dû survenir... C'est ce qu'il se passe de temps en temps quand on maintient soi-même ses propres outils ^^'
 

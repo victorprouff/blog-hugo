@@ -2,6 +2,9 @@
 title: "Merci"
 description: ""
 summary: ""
+url: /merci/
+toc: false
+comments: false
 draft: false
 ---
 
