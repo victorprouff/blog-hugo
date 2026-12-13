@@ -25,7 +25,7 @@ services:
   # Note : `hugo server` ne relaie pas /api/contact/ vers ce service ; en
   # local, le formulaire s'affiche mais l'envoi ne fonctionne pas.
   contact:
-    image: ghcr.io/victorprouff/contact:0.2
+    image: ghcr.io/victorprouff/contact:0.4
     restart: unless-stopped
     env_file: .env.contact
     volumes:
