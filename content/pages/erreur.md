@@ -5,6 +5,7 @@ summary: ""
 url: /erreur/
 toc: false
 comments: false
+rss: false
 draft: false
 ---
 

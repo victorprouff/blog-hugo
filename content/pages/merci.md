@@ -5,6 +5,7 @@ summary: ""
 url: /merci/
 toc: false
 comments: false
+rss: false
 draft: false
 ---
 

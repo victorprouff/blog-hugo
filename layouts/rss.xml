@@ -26,6 +26,8 @@
 {{- else }}
 {{- $pages = $pctx.Pages }}
 {{- end }}
+{{- /* Exclut les pages marquées `rss: false` dans leur front matter */}}
+{{- $pages = where $pages "Params.rss" "!=" false }}
 {{- $limit := .Site.Config.Services.RSS.Limit }}
 {{- if ge $limit 1 }}
 {{- $pages = $pages | first $limit }}
