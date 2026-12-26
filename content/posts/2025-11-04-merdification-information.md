@@ -3,7 +3,7 @@ title: "Merdification de l'information"
 description: "Réflexion sur la merdification de l'information dans les médias"
 summary: "Réflexion sur la merdification de l'information dans les médias"
 date: 2025-11-04T09:37:09+01:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 tags: [ "ia", "publicité", "veille", "Information" ]
 draft: false
 ---

@@ -5,6 +5,9 @@ summary: ""
 date: {{ .Date }}
 categories: [ {{ range $key, $value := .Site.Taxonomies.categories }}"{{ $key | humanize }}", {{ end }} ]
 tags: [{{range $name, $taxonomy := .Site.Taxonomies.tags}}"{{$name}}", {{end}}]
+toc: false
+comments: false
+rss: false
 draft: false
 ---
 

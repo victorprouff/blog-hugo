@@ -6,6 +6,7 @@ categories: ["Astuces"]
 tags: [ "Visual Studio Code" ]
 date: 2021-05-05T19:33:31+02:00
 draft: false
+toc: false
 ---
 
 Un petit article pour partager une astuce bien pratique pour se connecter à un serveur distant en SSH ou développer à distance sur un Raspberry pi.

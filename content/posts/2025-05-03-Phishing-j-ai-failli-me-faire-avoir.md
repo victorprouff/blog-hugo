@@ -3,9 +3,10 @@ title: "J'ai failli me faire avoir par mail de phishing"
 description: ""
 summary: ""
 date: 2025-05-09T07:00:55+02:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 tags: [ "Phishing" ]
 draft: false
+toc: false
 ---
 
 Je suis fatigué, mauvaise nuit, le boulot, bref, je pourrais trouver pleins d'excuses, mais le fait est que j'ai failli me faire avoir.

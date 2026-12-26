@@ -3,9 +3,10 @@ title: "Amour Pour Word"
 description: "Amour Pour Word ... ou pas."
 summary: "Amour Pour Word ... ou pas."
 date: 2025-08-26T15:53:06+02:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 tags: ["word", "Markdown" ]
 draft: false
+toc: false
 ---
 
 Encore un [article](https://eriac.hypotheses.org/80) lu sur le fait que Word n'est vraiment pas adapté à notre usage.

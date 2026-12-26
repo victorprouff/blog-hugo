@@ -89,7 +89,7 @@ title: "Test"
 description: ""
 summary: ""
 date: 2024-11-29T17:17:59+01:00
-categories: [ "Astuces", "Hugo", "Outils", "Projet", "Reflexion",  ]
+categories: [ "Astuces", "Hugo", "Outils", "Projet", "Réflexion",  ]
 tags: ["bash", "fluxrss", "hugo", "index", "multi os", "outils", "photo", "publicité", "python", "téléchargement", "unix", "veille", "visual studio code", "windows", "wistia", "youtube", "youtube-dl", "zsh", ]
 draft: false
 ---

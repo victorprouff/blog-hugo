@@ -3,8 +3,9 @@ title: "Le Superpouvoir Des Développeurs"
 description: "Réflexion sur les infinies possibilités des développeurs"
 summary: "Réflexion sur les infinies possibilités des développeurs"
 date: 2024-11-28T10:42:10+01:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 draft: true
+toc: false
 ---
 
 J'ai peut-être un biais vu que j'en suis un, mais j'ai quand même l'impression que savoir développer est une connaissance à part. N'importe quelle savoir faire permet de créer quelque chose. Si on connaît la musique, on peut créer des morceaux. Si on a des connaissances en menuiserie, on peut créer des objets en bois. Mais ce qu'il y a de particulier avec le fait de savoir développer c'est que ça peut toucher à tous les domaines en dehors de l'informatique. C'est même assez rare de faire de l'informatique pour de l'informatique. L'informatique est sauf exception, toujours au service de quelque chose. Ce qui m'a amené à travailler dans des domaines très différents : Archivage de document, supervision, banque, tickets-restaurant, publicité, rénovation énergétique, photographie, association d'escalade...

@@ -5,12 +5,10 @@ description: Petit projet de transfert de photo d'une carte SD à un répertoire
 summary: Petit projet de transfert de photo d'une carte SD à un répertoire spécifique avec trie par dates
 categories: [ "Projet" ]
 tags: [ "Python", "Photo" ]
-# series: ["Hugo"]
 draft: false
 ---
 
 # Transfert de photos via Python
-
 
 ## Problématique
 

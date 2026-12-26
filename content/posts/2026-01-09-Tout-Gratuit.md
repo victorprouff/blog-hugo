@@ -6,6 +6,7 @@ date: 2026-01-09T19:38:15+01:00
 categories: [ "Réflexion",  ]
 tags: [ "publicité", "gratuit" ]
 draft: false
+toc: false
 ---
 
 J'ai l'impression que les gens ont oublié que le numérique est physique et que les choses on un coût.

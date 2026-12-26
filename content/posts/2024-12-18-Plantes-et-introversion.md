@@ -3,7 +3,7 @@ title: "Plantes et Introversion"
 description: ""
 summary: ""
 date: 2024-12-18T07:53:35+01:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 draft: false
 ---
 

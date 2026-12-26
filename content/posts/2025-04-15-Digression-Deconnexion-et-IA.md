@@ -3,7 +3,7 @@ title: "Digression (Gression) - Déconnexion et IA"
 description: ""
 summary: ""
 date: 2025-04-15T07:44:29+02:00
-categories: [ "Reflexion" ]
+categories: [ "Réflexion" ]
 tags: ["IA", "déconnexion" ]
 draft: false
 ---
