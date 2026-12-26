@@ -23,6 +23,9 @@ Le service propose plusieurs avantages qui m'ont séduit :
 - Un design moderne
 - Des applications natives multiplateformes (Linux, Android, iPad en plus de l'interface web)
 
+<img src="/img/2026-12-26-découverte-pinepods-pour-écouter-podcasts/pinepods.webp" alt="Page d'accueil de PinePods" style="zoom:60%;" class="center">
+<img src="/img/2026-12-26-découverte-pinepods-pour-écouter-podcasts/pinepods2.webp" alt="Liste d'épisodes d'un podcast" style="zoom:60%;" class="center">
+
 Bref, que du bonheur.
 
 Je l'ai installé sur mon serveur à la maison et depuis, plus de bugs !
